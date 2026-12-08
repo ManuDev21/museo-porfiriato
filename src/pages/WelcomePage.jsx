@@ -112,16 +112,20 @@ export default function WelcomePage() {
               transition={{ delay: 0.5, duration: 1.6, ease: 'easeInOut' }}
               className="mb-10 h-px w-40 bg-gradient-to-r from-transparent via-gold to-transparent sm:w-72"
             />
-            <p className="mb-6 text-xs uppercase tracking-[0.5em] text-gold sm:text-sm">
+            <p className="mb-6 text-center text-[10px] uppercase tracking-[0.3em] text-gold sm:text-sm sm:tracking-[0.5em]">
               Museo Virtual · 1876 — 1911
             </p>
             <h1
-              className="title-reveal font-display text-center text-5xl font-bold text-ivory sm:text-7xl lg:text-8xl"
-              style={{ textShadow: '0 0 50px rgba(185,154,98,0.4)' }}
+              className="title-reveal font-display text-center font-bold text-ivory"
+              style={{
+                fontSize: 'clamp(2.4rem, 11vw, 7.5rem)',
+                lineHeight: 1.05,
+                textShadow: '0 0 50px rgba(185,154,98,0.4)',
+              }}
             >
               EL PORFIRIATO
             </h1>
-            <p className="subtitle-fade mt-8 max-w-2xl text-center font-editorial text-xl italic leading-relaxed text-beige sm:text-2xl">
+            <p className="subtitle-fade mt-8 max-w-2xl px-2 text-center font-editorial text-lg italic leading-relaxed text-beige sm:text-2xl">
               Treinta y cinco años de «orden y progreso»: modernización, desigualdad,
               resistencia y revolución. Un recorrido inmersivo por la era de Porfirio Díaz.
             </p>
@@ -131,20 +135,20 @@ export default function WelcomePage() {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8 }}
-                className="menu-rise mt-14 flex flex-col items-center gap-4 sm:flex-row"
+                className="menu-rise mt-12 flex w-full max-w-md flex-col items-center gap-3 px-4 sm:mt-14 sm:w-auto sm:max-w-none sm:flex-row"
               >
                 <button
                   onClick={enterMuseum}
-                  className="glow-gold group flex items-center gap-3 rounded-sm border border-gold/60 bg-coffee/60 px-10 py-4 font-display text-sm uppercase tracking-[0.3em] text-ivory backdrop-blur transition hover:bg-coffee"
+                  className="glow-gold group flex w-full items-center justify-center gap-3 rounded-sm border border-gold/60 bg-coffee/60 px-8 py-4 font-display text-sm uppercase tracking-[0.25em] text-ivory backdrop-blur transition hover:bg-coffee sm:w-auto"
                 >
-                  <DoorOpen size={18} className="text-gold transition group-hover:scale-110" />
+                  <DoorOpen size={18} className="shrink-0 text-gold transition group-hover:scale-110" />
                   Entrar al museo
                 </button>
                 <button
                   onClick={() => navigate('/about')}
-                  className="group flex items-center gap-3 rounded-sm border border-ivory/20 bg-transparent px-10 py-4 font-display text-sm uppercase tracking-[0.3em] text-ivory/80 backdrop-blur transition hover:border-gold/50 hover:text-ivory"
+                  className="group flex w-full items-center justify-center gap-3 rounded-sm border border-ivory/20 bg-transparent px-8 py-4 font-display text-sm uppercase tracking-[0.25em] text-ivory/80 backdrop-blur transition hover:border-gold/50 hover:text-ivory sm:w-auto"
                 >
-                  <BookOpen size={18} className="text-beige transition group-hover:text-gold" />
+                  <BookOpen size={18} className="shrink-0 text-beige transition group-hover:text-gold" />
                   Conocer el Porfiriato
                 </button>
               </motion.div>
